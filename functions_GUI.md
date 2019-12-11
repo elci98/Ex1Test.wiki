@@ -41,11 +41,11 @@ this method saves all collections functions to file
 this method uses BufferWriter and throws IOException if the file is not writable or the path does not exists.
 ### 17. public void drawFunctions(int width, int height, Range rx, Range ry, int resolution)
 this method uses StdDraw class to draw all functions in the collection in  GUI window
-** width,height- is the size parameters of the GUI window.
-** rx,ry- defines for us the X axis scale and Y axis scale.
-** resolution- we define x steps with (rx.max-rx.min)/resolution.
-*as much as resolution`s value increase, the number of steps also, beacuse every step is much smaller.\ 
-*as much as step`s value decrease the draw ing will be more accurate. 
+* width,height- is the size parameters of the GUI window.
+* rx,ry- defines for us the X axis scale and Y axis scale.
+* resolution- we define x steps with (rx.max-rx.min)/resolution.
+(as much as resolution`s value increase, the number of steps also, beacuse every step is much smaller)\ 
+(as much as step`s value decrease the draw ing will be more accurate) 
 ### 18. public void drawFunctions(String json_file)
 this method reades the parameters for the method drawFunctions(int width, int height, Range rx, Range ry, int resolution).\
 this method uses JSON SIMPLE.
