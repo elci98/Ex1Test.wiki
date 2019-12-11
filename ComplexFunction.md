@@ -13,7 +13,7 @@ ComplexFunction have three different constructors:
 ## _methods_
 ### 1. void plus(function f1)
  let the current function be cf for current function, when writing cf.plus(f1) the result will be that now cf=plus(cf,f1)
-### 1. void mul(function f1)
+### 2. void mul(function f1)
  same explanation as plus the only difference is cf=mul(cf,f1)
 ### 3. void div(function f1)
  same explanation as plus the only difference is cf=div(cf,f1)
